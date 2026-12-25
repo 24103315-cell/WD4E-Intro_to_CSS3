@@ -1,89 +1,94 @@
-/* Shared stylesheet for all three pages */
+/* One shared stylesheet for all three pages. */
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 100%;
+  margin: 2%;
   line-height: 1.6;
-  margin: 0;
-  padding: 0;
-  color: #243447;
-  background-color: #f4f8fb;
+  color: #222;
 }
 
 header {
-  background-color: #dceef7;
-  padding: 24px 5%;
-  text-align: center;
+  background-color: #dceef8;
+  padding: 1.25rem;
 }
 
 nav {
-  background-color: #174a68;
-  padding: 12px;
-  margin-bottom: 20px;
+  background-color: #285f8f;
+  padding: 0.5rem;
 }
 
 nav ul {
-  list-style-type: none;
-  margin: 0;
   padding: 0;
+  margin: 0;
 }
 
 li {
   display: inline-block;
   width: 30%;
   text-align: center;
+  box-sizing: border-box;
 }
 
 nav a {
-  color: #ffffff;
-  text-decoration: none;
+  color: #fff;
   font-weight: bold;
-  display: inline-block;
-  padding: 8px;
+  text-decoration: none;
 }
 
-nav a:hover,
-nav a:focus {
-  background-color: #ffffff;
-  color: #174a68;
-  border-radius: 4px;
+header > img {
+  display: block;
+  max-width: 200px;
+  width: 30%;
+  height: auto;
+  margin: 1rem auto;
 }
 
 main {
-  background-color: #ffffff;
-  font-size: 1.05em;
-  margin: 24px auto;
-  padding: 24px;
-  width: 85%;
-  max-width: 1100px;
-}
-
-footer {
-  background-color: #174a68;
-  color: #ffffff;
-  padding: 18px 5%;
-  text-align: center;
-}
-
-footer a {
-  color: #ffffff;
+  background-color: #f4f8fb;
+  font-size: 1.1rem;
+  padding: 1.25rem;
 }
 
 h1 {
   text-align: center;
   font-family: Georgia, "Times New Roman", serif;
-  color: #174a68;
+  color: #173f5f;
 }
 
 p {
-  line-height: 1.8;
+  line-height: 1.7;
 }
 
-img {
-  max-width: 100%;
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gallery img {
+  width: 30%;
   height: auto;
+  object-fit: cover;
 }
 
-main img {
-  margin: 8px;
-  vertical-align: middle;
+footer {
+  background-color: #dceef8;
+  padding: 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 650px) {
+  li {
+    display: block;
+    width: 100%;
+    margin: 0.4rem 0;
+  }
+
+  .gallery img {
+    width: 100%;
+  }
 }
