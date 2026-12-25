@@ -1,4 +1,89 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 150%;
+/* Shared stylesheet for all three pages */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  color: #243447;
+  background-color: #f4f8fb;
+}
+
+header {
+  background-color: #dceef7;
+  padding: 24px 5%;
+  text-align: center;
+}
+
+nav {
+  background-color: #174a68;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: inline-block;
+  width: 30%;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  padding: 8px;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #ffffff;
+  color: #174a68;
+  border-radius: 4px;
+}
+
+main {
+  background-color: #ffffff;
+  font-size: 1.05em;
+  margin: 24px auto;
+  padding: 24px;
+  width: 85%;
+  max-width: 1100px;
+}
+
+footer {
+  background-color: #174a68;
+  color: #ffffff;
+  padding: 18px 5%;
+  text-align: center;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #174a68;
+}
+
+p {
+  line-height: 1.8;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main img {
+  margin: 8px;
+  vertical-align: middle;
 }
